@@ -1,0 +1,3 @@
+Hi {name}, thanks for asking to join {chat}!
+
+We post one short update every morning. An admin will look at your request soon.
